@@ -69,23 +69,6 @@ export const Hero = () => {
               </Button>
             </div>
 
-            {/* Quick Metrics Bar */}
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-6 border-t border-gray-200/80 max-w-xl">
-              {quickStats.map((stat) => {
-                const Icon = stat.icon;
-                return (
-                  <div key={stat.label} className="flex items-center gap-2.5 p-2.5 rounded-xl bg-gray-50/80 border border-gray-200/60">
-                    <div className="p-1.5 bg-accent/10 text-accent rounded-lg shrink-0">
-                      <Icon className="w-4 h-4" />
-                    </div>
-                    <div>
-                      <div className="text-xs font-bold text-gray-900">{stat.label}</div>
-                      <div className="text-[10px] text-gray-500">{stat.subtext}</div>
-                    </div>
-                  </div>
-                );
-              })}
-            </div>
           </div>
 
           {/* Profile Avatar Card */}

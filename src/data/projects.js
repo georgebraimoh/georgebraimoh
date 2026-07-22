@@ -50,24 +50,3 @@ export const featuredProjects = [
     ]
   }
 ];
-
-export const additionalProjects = [
-  {
-    id: "currently-building",
-    title: "More Engineering Projects Coming Soon",
-    subtitle: "Currently Building",
-    description:
-      "I'm actively building production-ready web applications to strengthen my frontend engineering portfolio. New case studies with source code and live demos will be published here as they are completed.",
-    techStack: [
-      "React",
-      "JavaScript",
-      "Tailwind CSS",
-      "Node.js",
-      "REST APIs",
-    ],
-    github: "https://github.com/georgebraimoh",
-    liveDemo: "#",
-    image: null,
-    status: "In Progress",
-  },
-];
