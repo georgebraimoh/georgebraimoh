@@ -1,5 +1,5 @@
 import ScreenlyImage from "../assets/images/screenly.JPG";
-import ChopSpotsImage from "../assets/images/chopSpots.JPG";
+import ChopSpotsImage from "../assets/images/chopspots.JPG";
 
 
 export const featuredProjects = [
