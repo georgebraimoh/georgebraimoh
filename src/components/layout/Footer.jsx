@@ -17,11 +17,7 @@ export const Footer = () => {
           <span>All rights reserved.</span>
         </div>
 
-        {/* Center: Tech stack tag */}
-        <div className="flex items-center gap-1.5 text-xs text-secondary bg-white px-3 py-1.5 rounded-badge border border-border">
-          <span>Engineered with React 19 & Tailwind CSS</span>
-        </div>
-
+      
         {/* Right: GitHub repository link */}
         <div>
           <a
