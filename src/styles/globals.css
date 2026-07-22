@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  :focus-visible {
+    outline: 2px solid #2563EB;
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background-color: #2563EB;
+    color: #FFFFFF;
+  }
+}
+
+@layer utilities {
+  /* Linear/Vercel style subtle background grid pattern */
+  .bg-grid-pattern {
+    background-image: radial-gradient(#E5E7EB 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+  
+  .bg-gradient-radial {
+    background: radial-gradient(circle at 50% 0%, rgba(37, 99, 235, 0.06) 0%, transparent 70%);
+  }
+}
+
+@layer components {
+  /* 2026 Industry Standard Card Style */
+  .portfolio-card {
+    @apply bg-white border border-gray-200/80 rounded-2xl p-6 md:p-8 transition-all duration-300 shadow-[0_2px_8px_rgba(0,0,0,0.04)];
+  }
+  
+  .portfolio-card-hover {
+    @apply hover:border-accent/40 hover:shadow-[0_12px_24px_rgba(37,99,235,0.08)] hover:-translate-y-1 transition-all duration-300;
+  }
+
+  /* Sleek pill badge style */
+  .tech-pill {
+    @apply inline-flex items-center gap-1.5 px-3 py-1 bg-gray-50 text-gray-700 border border-gray-200/70 rounded-full text-xs font-medium hover:border-gray-300 transition-colors;
+  }
+}
+
+/* Custom modern scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FAFAFA;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #E5E7EB;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2563EB;
+}
