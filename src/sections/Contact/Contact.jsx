@@ -16,32 +16,6 @@ export const Contact = () => {
           title="Let's Connect"
           description="Open for frontend, React, and web engineering roles. Feel free to reach out directly."
         />
-
-        {/* CTA Banner */}
-        <div className="portfolio-card bg-surface border-accent/20 p-8 sm:p-10 mb-10 text-center max-w-3xl mx-auto shadow-xs">
-          <span className="inline-block px-3 py-1 bg-accent/10 text-accent font-semibold text-xs rounded-badge uppercase tracking-wider mb-3">
-            Open for Opportunities
-          </span>
-          
-          <h3 className="text-2xl font-bold text-primary mb-3">
-            Frontend & React Developer Roles
-          </h3>
-          
-          <p className="text-sm text-secondary max-w-lg mx-auto mb-6 leading-relaxed">
-            Available for full-time roles in Abuja, hybrid arrangements, or remote engineering opportunities.
-          </p>
-
-          <Button
-            href={`mailto:${contactInfo.email}?subject=Frontend%20Developer%20Opportunity`}
-            variant="primary"
-            size="md"
-            icon={FaPaperPlane}
-            ariaLabel="Send email to George Braimoh"
-          >
-            Email Me ({contactInfo.email})
-          </Button>
-        </div>
-
         {/* Contact Details */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4 max-w-3xl mx-auto">
           <ContactItem
