@@ -23,11 +23,7 @@ export const Hero = () => {
               <span className="inline-flex items-center gap-2 px-3 py-1 bg-emerald-50/80 text-emerald-700 border border-emerald-200/80 rounded-full text-xs font-semibold shadow-2xs">
                 <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
                 Available for Software Engineering Roles
-              </span>
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-gray-50 text-gray-600 border border-gray-200/80 rounded-full text-xs font-medium">
-                <FaLocationDot className="w-3 h-3 text-gray-500" />
-                Abuja, Nigeria
-              </span>
+              </span> 
             </div>
 
             {/* Candidate Title */}
