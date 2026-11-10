@@ -9,9 +9,9 @@ export const Experience = () => {
     <section id="experience" className="py-20 md:py-28 bg-white border-b border-border">
       <Container>
         <SectionHeading
-          eyebrow="Career Timeline"
-          title="Work Experience"
-          description="Track record of delivering production frontend applications, collaborating on open-source codebases, and building client UI solutions."
+          eyebrow="Experience"
+          title="Where I Have Worked"
+          description="My background building frontend applications for clients, personal projects, and open source work."
         />
 
         <div className="max-w-4xl mx-auto">

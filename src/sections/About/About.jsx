@@ -11,37 +11,21 @@ export const About = () => {
       <Container>
         <SectionHeading
           eyebrow="About Me"
-          title="Building, Learning, Improving"
-          description="I'm a frontend developer passionate about creating modern web experiences and continuously growing as a software engineer."
+          title="Building with Purpose"
+          description="A quick look at my background, how I approach frontend engineering, and what I enjoy building."
         />
 
-        <div className="max-w-4xl mx-auto space-y-6 text-base md:text-lg leading-8 text-secondary">
+        <div className="max-w-3xl mx-auto space-y-6 text-base md:text-lg leading-relaxed text-secondary">
           <p>
-            Hi, I'm <span className="font-semibold text-primary">George Braimoh</span>, a
-            frontend developer with a background in Computer Science and a passion for
-            building clean, responsive, and user-friendly web applications. I enjoy
-            turning ideas and designs into real products that people can use every day.
+            I am <span className="font-semibold text-primary">George Braimoh</span>, a frontend developer based in Abuja, Nigeria, with a BSc in Computer Science from Federal University Dutse. I build responsive, accessible web applications using React, JavaScript, and Tailwind CSS.
           </p>
 
           <p>
-            My journey into web development started with curiosity about how websites
-            work. Since then, I've dedicated my time to learning modern technologies
-            like React, JavaScript, Tailwind CSS, and REST APIs while building projects
-            that challenge me to become a better developer.
+            My sweet spot is bridging design and engineering. I take Figma wireframes and turn them into pixel accurate, production ready interfaces that feel intuitive on any screen size. Along the way, I integrate REST APIs, wire up backends with tools like Supabase, and keep code modular and easy to maintain.
           </p>
 
           <p>
-            I especially enjoy transforming Figma designs into responsive interfaces,
-            writing reusable components, improving performance, and creating intuitive
-            user experiences. Every project is an opportunity to write cleaner code,
-            solve new problems, and learn better development practices.
-          </p>
-
-          <p>
-            I'm currently focused on strengthening my frontend engineering skills while
-            expanding into backend development to become a well-rounded software
-            engineer. I'm always learning, building, and looking for opportunities to
-            collaborate on meaningful products that make a real impact.
+            I care about the details that matter to users: quick load times, clear feedback on user actions, and clean layouts that work seamlessly on mobile. I am actively looking for full time frontend or React developer roles where I can build impactful products with a collaborative engineering team.
           </p>
         </div>
       </Container>

@@ -5,7 +5,7 @@ export const socialLinks = [
     name: 'GitHub',
     url: 'https://github.com/georgebraimoh',
     icon: FaGithub,
-    ariaLabel: 'Visit George Braimoh\'s GitHub profile',
+    ariaLabel: 'Visit George Braimoh on GitHub',
   },
   {
     name: 'LinkedIn',
@@ -29,7 +29,7 @@ export const socialLinks = [
 
 export const contactInfo = {
   email: 'georgebraimoh@gmail.com',
-  phone: '+234 9012484334',
+  phone: '+234 901 248 4334',
   location: 'Abuja, Nigeria',
-  availability: 'Open for full-time frontend roles, contract, & remote opportunities',
+  availability: 'Open for full time frontend roles and remote opportunities',
 };

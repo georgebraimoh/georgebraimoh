@@ -11,9 +11,9 @@ export const Education = () => {
     <section id="education" className="py-20 md:py-28 bg-surface border-b border-border">
       <Container>
         <SectionHeading
-          eyebrow="Academic Background"
-          title="Education & Credentials"
-          description="Formal computer science education background and continuous technical certifications."
+          eyebrow="Education"
+          title="Degree & Certifications"
+          description="Formal education in Computer Science and hands on certification in UI and UX design."
         />
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
@@ -31,7 +31,7 @@ export const Education = () => {
           <div className="lg:col-span-5">
             <div className="flex items-center gap-2 mb-6">
               <FaCertificate className="w-5 h-5 text-accent" />
-              <h3 className="text-xl font-bold text-primary">Professional Certifications</h3>
+              <h3 className="text-xl font-bold text-primary">Certifications</h3>
             </div>
 
             <div className="space-y-4">

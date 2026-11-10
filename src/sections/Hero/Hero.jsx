@@ -1,29 +1,22 @@
 import React from 'react';
-import { FaLocationDot, FaArrowDown, FaFileArrowDown, FaCheck, FaCode, FaGaugeHigh, FaLayerGroup } from 'react-icons/fa6';
+import { FaArrowDown, FaFileArrowDown, FaCode, FaGaugeHigh } from 'react-icons/fa6';
 import Container from '../../components/ui/Container';
 import Button from '../../components/ui/Button';
-import SocialLinks from '../../components/ui/SocialLinks';
-import Badge from '../../components/ui/Badge';
 import Main from "../../assets/images/Main.jpeg";
 
 export const Hero = () => {
-  const quickStats = [
-    { icon: FaCode, label: 'React 19 & ES6+', subtext: 'Modern Architecture' },
-    { icon: FaGaugeHigh, label: '98+ Lighthouse', subtext: 'Ultra-Fast Performance' },
-  ];
-
   return (
     <section className="relative py-20 md:py-28 bg-white border-b border-gray-200/80 bg-gradient-radial overflow-hidden">
       <Container>
         <div className="flex flex-col-reverse lg:flex-row items-center justify-between gap-12 lg:gap-16">
           {/* Main Hero Column */}
           <div className="w-full lg:w-3/5 text-left">
-            {/* Status Pills */}
+            {/* Status Pill */}
             <div className="flex flex-wrap items-center gap-2.5 mb-6">
               <span className="inline-flex items-center gap-2 px-3 py-1 bg-emerald-50/80 text-emerald-700 border border-emerald-200/80 rounded-full text-xs font-semibold shadow-2xs">
                 <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-                Available for Software Engineering Roles
-              </span> 
+                Available for Frontend & React Roles
+              </span>
             </div>
 
             {/* Candidate Title */}
@@ -31,12 +24,12 @@ export const Hero = () => {
               George Braimoh
             </h1>
             <p className="text-xl sm:text-2xl font-bold text-accent mt-2 mb-4">
-              Frontend Developer <span className="text-gray-500 font-normal text-lg sm:text-xl">• React • JavaScript • Tailwind CSS</span>
+              Frontend Developer <span className="text-gray-500 font-normal text-lg sm:text-xl">• React, JavaScript, Tailwind CSS</span>
             </p>
 
             {/* Value Proposition */}
             <p className="text-base sm:text-lg text-gray-600 leading-relaxed max-w-xl mb-8">
-              I build fast, accessible web applications with React, JavaScript, and Tailwind CSS.Turning Figma designs into production-ready interfaces, API integration, and performance optimization.
+              I build fast, accessible web applications with React, JavaScript, and Tailwind CSS. Focused on writing clean code, turning Figma mockups into production interfaces, and connecting reliable APIs.
             </p>
 
             {/* Primary & Secondary Action CTAs */}
@@ -53,7 +46,7 @@ export const Hero = () => {
               </Button>
 
               <Button
-                href="/resume.pdf"
+                href="/George-Braimoh-Resume.pdf"
                 target="_blank"
                 download="George_Braimoh_Frontend_Developer_Resume.pdf"
                 variant="outline"
@@ -61,10 +54,9 @@ export const Hero = () => {
                 icon={FaFileArrowDown}
                 ariaLabel="Download Resume PDF"
               >
-                Download CV
+                Download Resume
               </Button>
             </div>
-
           </div>
 
           {/* Profile Avatar Card */}
@@ -77,7 +69,7 @@ export const Hero = () => {
               <div className="relative w-52 h-52 sm:w-64 sm:h-64 rounded-full overflow-hidden border-4 border-white shadow-xl bg-white">
                 <img
                   src={Main}
-                  alt="George Braimoh — Frontend Developer"
+                  alt="George Braimoh, Frontend Developer"
                   loading="eager"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
@@ -86,7 +78,7 @@ export const Hero = () => {
               {/* Floating tech badge */}
               <div className="absolute -bottom-2 -left-2 bg-white/95 backdrop-blur-md px-3 py-1.5 rounded-full border border-gray-200 shadow-md flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-accent animate-ping" />
-                <span className="text-xs font-bold text-gray-900">Web Developer</span>
+                <span className="text-xs font-bold text-gray-900">React Developer</span>
               </div>
             </div>
           </div>

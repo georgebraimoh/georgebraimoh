@@ -8,25 +8,25 @@ export const ProjectCard = ({ project, isFeatured = false }) => {
     return (
       <div className="portfolio-card portfolio-card-hover flex flex-col h-full group">
         <div className="relative overflow-hidden rounded-xl aspect-video mb-4 bg-gray-100 border border-gray-200/80">
-         {project.image ? (
-  <img
-    src={project.image}
-    alt={`Screenshot of ${project.title}`}
-    loading="lazy"
-    className="object-cover w-full h-full group-hover:scale-105 transition-transform duration-500"
-  />
-) : (
-  <div className="w-full h-full flex items-center justify-center bg-gradient-to-br from-slate-50 to-slate-100">
-    <div className="text-center px-6">
-      <div className="text-2xl font-extrabold tracking-tight text-slate-900">
-        COMING SOON
-      </div>
-      <div className="mt-2 text-sm text-slate-500">
-        New engineering project
-      </div>
-    </div>
-  </div>
-)}
+          {project.image ? (
+            <img
+              src={project.image}
+              alt={`Screenshot of ${project.title}`}
+              loading="lazy"
+              className="object-cover w-full h-full group-hover:scale-105 transition-transform duration-500"
+            />
+          ) : (
+            <div className="w-full h-full flex items-center justify-center bg-gradient-to-br from-slate-50 to-slate-100">
+              <div className="text-center px-6">
+                <div className="text-2xl font-extrabold tracking-tight text-slate-900">
+                  COMING SOON
+                </div>
+                <div className="mt-2 text-sm text-slate-500">
+                  New project in progress
+                </div>
+              </div>
+            </div>
+          )}
           <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
         </div>
 
@@ -59,7 +59,7 @@ export const ProjectCard = ({ project, isFeatured = false }) => {
               variant="outline"
               size="sm"
               icon={FaGithub}
-              ariaLabel={`View ${project.title} code`}
+              ariaLabel={`View ${project.title} source code`}
             >
               Code
             </Button>
@@ -73,7 +73,7 @@ export const ProjectCard = ({ project, isFeatured = false }) => {
               icon={FaArrowUpRightFromSquare}
               ariaLabel={`Open ${project.title} live demo`}
             >
-              Demo
+              Live Demo
             </Button>
           )}
         </div>
@@ -82,7 +82,7 @@ export const ProjectCard = ({ project, isFeatured = false }) => {
   }
 
   return (
-    <div className="portfolio-card portfolio-card-hover flex flex-col lg:flex-row gap-6 lg:gap-10 mb-10 group">
+    <div className="portfolio-card portfolio-card-hover flex flex-col lg:flex-row gap-6 lg:gap-10 mb-8 group">
       {/* Thumbnail Section */}
       <div className="w-full lg:w-1/2 flex flex-col justify-between">
         <div className="relative overflow-hidden rounded-xl border border-gray-200/80 bg-gray-100 aspect-video shadow-xs mb-3">
@@ -96,6 +96,18 @@ export const ProjectCard = ({ project, isFeatured = false }) => {
             <Badge variant="accent" size="sm">Featured Project</Badge>
           </div>
         </div>
+
+        {/* Highlights / Metrics */}
+        {project.metrics && (
+          <div className="grid grid-cols-3 gap-2">
+            {project.metrics.map((metric) => (
+              <div key={metric.label} className="bg-gray-50/80 p-2 rounded-xl border border-gray-200/80 text-center">
+                <div className="text-[10px] text-gray-500 uppercase font-semibold tracking-wider">{metric.label}</div>
+                <div className="text-xs font-bold text-gray-900">{metric.value}</div>
+              </div>
+            ))}
+          </div>
+        )}
       </div>
 
       {/* Details Section */}
@@ -116,14 +128,14 @@ export const ProjectCard = ({ project, isFeatured = false }) => {
             {project.description}
           </p>
 
-          {/* Key Deliverables */}
+          {/* Key Features */}
           {project.keyFeatures && (
-            <div className="mb-4 bg-gray-50/80 p-3 rounded-xl border border-gray-200/60">
-              <div className="text-[11px] font-bold text-gray-700 uppercase tracking-wider mb-2">Core Deliverables</div>
-              <ul className="grid grid-cols-2 gap-2 text-xs text-gray-600">
+            <div className="mb-4 bg-gray-50/80 p-3.5 rounded-xl border border-gray-200/60">
+              <div className="text-[11px] font-bold text-gray-700 uppercase tracking-wider mb-2">Key Highlights</div>
+              <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-gray-600">
                 {project.keyFeatures.map((feature, idx) => (
-                  <li key={idx} className="flex items-center gap-1.5">
-                    <FaCheck className="w-3 h-3 text-emerald-600 shrink-0" />
+                  <li key={idx} className="flex items-start gap-1.5">
+                    <FaCheck className="w-3.5 h-3.5 text-emerald-600 shrink-0 mt-0.5" />
                     <span>{feature}</span>
                   </li>
                 ))}

@@ -2,20 +2,19 @@ import React from 'react';
 import Container from '../../components/ui/Container';
 import SectionHeading from '../../components/ui/SectionHeading';
 import ProjectCard from '../../components/cards/ProjectCard';
-import { featuredProjects} from '../../data/projects';
+import { featuredProjects } from '../../data/projects';
 
 export const Projects = () => {
   return (
     <section id="projects" className="py-20 md:py-28 bg-white border-b border-border">
       <Container>
         <SectionHeading
-          eyebrow="Portfolio & Case Studies"
+          eyebrow="Selected Work"
           title="Featured Projects"
-          description="Production-grade web applications built with React, JavaScript, and Tailwind CSS. Each project demonstrates real problem solving, API integration, and Figma accuracy."
+          description="A selection of web apps I have built, each with working live demos and public source code."
         />
 
-        {/* Featured Projects Showcase (Screenly & ChopSpots) */}
-        <div className="mb-20">
+        <div className="space-y-12">
           {featuredProjects.map((project) => (
             <ProjectCard key={project.id} project={project} isFeatured={true} />
           ))}

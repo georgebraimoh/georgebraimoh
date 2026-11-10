@@ -68,7 +68,7 @@ export const Navbar = () => {
             href="https://github.com/georgebraimoh"
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="View George Braimoh's GitHub profile"
+            aria-label="Visit George Braimoh on GitHub"
             className="p-2 text-gray-600 hover:text-gray-900 hover:bg-gray-100 rounded-xl transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-accent"
           >
             <FaGithub className="w-4 h-4" aria-hidden="true" />
@@ -84,17 +84,17 @@ export const Navbar = () => {
             <FaLinkedin className="w-4 h-4" aria-hidden="true" />
           </a>
 
-        <Button
-  href="/George-Braimoh-Resume.pdf"
-  target="_blank"
-  download="George_Braimoh_Frontend_Developer_Resume.pdf"
-  variant="primary"
-  size="sm"
-  icon={FaFileArrowDown}
-  ariaLabel="Download George Braimoh's Resume"
->
-  Resume
-</Button>
+          <Button
+            href="/George-Braimoh-Resume.pdf"
+            target="_blank"
+            download="George_Braimoh_Frontend_Developer_Resume.pdf"
+            variant="primary"
+            size="sm"
+            icon={FaFileArrowDown}
+            ariaLabel="Download George Braimoh's Resume"
+          >
+            Resume
+          </Button>
         </div>
 
         {/* Mobile Hamburger Button */}
@@ -152,7 +152,7 @@ export const Navbar = () => {
             </div>
 
             <Button
-              href="/resume.pdf"
+              href="/George-Braimoh-Resume.pdf"
               target="_blank"
               download="George_Braimoh_Frontend_Developer_Resume.pdf"
               variant="primary"
@@ -161,7 +161,7 @@ export const Navbar = () => {
               className="w-full justify-center"
               ariaLabel="Download Resume PDF"
             >
-              Download CV / Resume
+              Download Resume
             </Button>
           </div>
         </div>
