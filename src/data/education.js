@@ -1,14 +1,20 @@
 export const education = [
   {
     id: 'fud',
-    degree: 'BSc Computer Science',
+    degree: 'B.Sc. Computer Science',
     institution: 'Federal University Dutse',
-    period: '2017 – 2021',
+    period: 'Degree',
+    note: 'Core grounding in software engineering, algorithms, data structures, databases, and web technologies.',
   },
 ];
 
 export const certifications = [
-  { id: 'rwd', title: 'Responsive Web Design', status: 'Planned' },
-  { id: 'js-algorithms', title: 'JavaScript Algorithms', status: 'Planned' },
-  { id: 'react-cert', title: 'React Developer', status: 'Planned' },
+  {
+    id: 'udemy-figma',
+    title: 'UI/UX Design with Figma',
+    issuer: 'Udemy',
+    date: 'Issued 2022',
+    credentialUrl: 'https://www.udemy.com/certificate/UC-c5537eab-eac7-4bc8-a39f-db79611b41bc/',
+    status: 'Verified',
+  },
 ];

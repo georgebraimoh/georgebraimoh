@@ -1,13 +1,34 @@
-const SkillCard = ({ title, skills }) => (
-  <article className="rounded-card-lg border border-border bg-surface p-6">
-    <h3 className="text-lg font-semibold text-primary">{title}</h3>
-    <ul className="mt-4 flex flex-wrap gap-2" role="list">
-      {skills.map((skill) => (
+const SkillCard = ({ index, title, summary, skills }) => (
+  <article
+    data-skill-card
+    className="group flex flex-col justify-between rounded-card-lg border border-white/15 bg-ink-surface p-6 transition-all duration-300 hover:-translate-y-1 hover:border-cobalt-bright/60 sm:p-8"
+  >
+    <div>
+      <div className="flex items-center justify-between gap-3 border-b border-white/10 pb-4">
+        <span className="font-mono text-xs font-semibold uppercase tracking-widest text-cobalt-bright transition-colors group-hover:text-vermilion-soft">
+          {index}
+        </span>
+        <span className="font-mono text-[11px] uppercase tracking-wider text-ink-muted">
+          {skills.length} capabilities
+        </span>
+      </div>
+
+      <h3 className="mt-5 font-display text-2xl font-bold uppercase tracking-tight text-paper">
+        {title}
+      </h3>
+      <p className="mt-2 text-sm leading-relaxed text-ink-muted">{summary}</p>
+    </div>
+
+    <ul className="mt-8 divide-y divide-white/10 border-t border-white/10" role="list">
+      {skills.map((skill, idx) => (
         <li
           key={skill}
-          className="rounded-full border border-border bg-background px-3 py-1.5 text-sm font-medium text-secondary"
+          className="flex items-center justify-between py-2.5 text-sm text-paper/90 transition-transform duration-200 group-hover:translate-x-0.5"
         >
-          {skill}
+          <span>{skill}</span>
+          <span className="font-mono text-[11px] text-ink-muted">
+            0{idx + 1}
+          </span>
         </li>
       ))}
     </ul>

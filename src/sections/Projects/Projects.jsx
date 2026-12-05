@@ -1,36 +1,93 @@
+import { useRef } from 'react';
+import { useGSAP } from '@gsap/react';
 import Container from '@/components/ui/Container';
 import SectionHeading from '@/components/ui/SectionHeading';
 import ProjectCard from '@/components/cards/ProjectCard';
-import { featuredProjects, additionalProjects } from '@/data/projects';
+import { useVisualCapabilities } from '@/hooks/useVisualCapabilities';
+import { getGsap } from '@/lib/gsap';
+import { featuredProjects } from '@/data/projects';
 
-const Projects = () => (
-  <section id="projects" className="section-padding bg-surface" aria-labelledby="projects-heading">
-    <Container>
-      <SectionHeading
-        id="Projects"
-        titleId="projects-heading"
-        title="Featured work"
-        subtitle="Production-ready applications demonstrating React architecture, API integration, and design-to-code skills."
-      />
+const Projects = () => {
+  const sectionRef = useRef(null);
+  const { prefersReducedMotion, isMobile } = useVisualCapabilities();
 
-      <div className="space-y-8">
-        {featuredProjects.map((project) => (
-          <ProjectCard key={project.id} project={project} featured />
-        ))}
-      </div>
+  useGSAP(
+    () => {
+      if (prefersReducedMotion || !sectionRef.current) return;
+      const { gsap } = getGsap();
+      const blocks = sectionRef.current.querySelectorAll('[data-project-block]');
 
-      <div className="mt-16">
-        <h3 className="mb-8 text-2xl font-bold text-primary">
-          Additional Projects
-        </h3>
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-2 xl:grid-cols-4">
-          {additionalProjects.map((project) => (
+      blocks.forEach((block) => {
+        gsap.fromTo(
+          block,
+          { y: 32, opacity: 0 },
+          {
+            y: 0,
+            opacity: 1,
+            duration: 0.75,
+            ease: 'power3.out',
+            clearProps: 'transform,opacity',
+            scrollTrigger: {
+              trigger: block,
+              start: 'top 84%',
+              once: true,
+            },
+          }
+        );
+
+        if (!isMobile) {
+          const media = block.querySelector('[data-project-media]');
+          if (media) {
+            gsap.fromTo(
+              media,
+              { yPercent: -4 },
+              {
+                yPercent: 4,
+                ease: 'none',
+                scrollTrigger: {
+                  trigger: block,
+                  start: 'top bottom',
+                  end: 'bottom top',
+                  scrub: true,
+                },
+              }
+            );
+          }
+        }
+      });
+    },
+    { scope: sectionRef, dependencies: [prefersReducedMotion, isMobile] }
+  );
+
+  return (
+    <section
+      id="projects"
+      ref={sectionRef}
+      className="section-padding border-b border-white/15 bg-ink text-paper"
+      aria-labelledby="projects-heading"
+    >
+      <Container>
+        <div className="flex flex-wrap items-end justify-between gap-6">
+          <SectionHeading
+            eyebrow="02 / Selected Work"
+            titleId="projects-heading"
+            title="Projects & Worlds"
+            subtitle="Real products, interactive music-industry worldbuilding, and design-to-code implementations."
+            tone="dark"
+          />
+          <p className="mb-12 font-mono text-xs uppercase tracking-widest text-ink-muted sm:mb-16">
+            {featuredProjects.length} Selected Works
+          </p>
+        </div>
+
+        <div className="space-y-12 lg:space-y-16">
+          {featuredProjects.map((project) => (
             <ProjectCard key={project.id} project={project} />
           ))}
         </div>
-      </div>
-    </Container>
-  </section>
-);
+      </Container>
+    </section>
+  );
+};
 
 export default Projects;
