@@ -1,201 +1,71 @@
 # George Braimoh — Portfolio
 
-Production-ready personal portfolio website for a Frontend Developer applying to software engineering, React, and UI engineering roles.
+Personal portfolio for **George Braimoh**, built with React 19, Vite, Tailwind CSS, GSAP, and Lenis.
 
-**Live demo:** Deploy to Vercel or Netlify after setup.
-
----
-
-## Overview
-
-A minimalist, recruiter-friendly portfolio built with React 19 and Tailwind CSS. Designed for clarity, accessibility, performance, and maintainability — not visual gimmicks.
-
-**Candidate:** George Braimoh — Frontend Developer, Abuja, Nigeria
+**Repository:** `https://github.com/georgebraimoh/georgebraimoh`
 
 ---
 
 ## Tech Stack
 
 | Technology | Purpose |
-|------------|---------|
-| React 19 | UI components and state |
+|---|---|
+| React 19 | UI components and application state |
 | Vite 6 | Dev server and production bundler |
-| JavaScript | Application language (no TypeScript) |
-| Tailwind CSS 3 | Utility-first styling |
-| React Icons | Accessible icon components |
-
-**Intentionally excluded:** Framer Motion, GSAP, Bootstrap, Material UI, ShadCN, and other animation/UI libraries.
-
----
-
-## Features
-
-- Sticky navigation with mobile hamburger menu
-- Hero with CTAs, social links, and profile placeholder
-- About, Projects, Skills, Experience, Education, Contact sections
-- Featured project cards (Screenly, ChopSpots) with detailed breakdowns
-- Additional placeholder projects
-- Data-driven content from `src/data/`
-- Reusable UI components (Button, Badge, Container, etc.)
-- SEO meta tags, Open Graph, and Twitter cards
-- WCAG 2.1 AA accessibility (skip link, semantic HTML, focus states, ARIA)
-- Lazy-loaded project images
-- Resume download at `/resume.pdf`
+| JavaScript | Application language |
+| Tailwind CSS 3 | Design tokens, layout, and responsive styling |
+| GSAP + ScrollTrigger | Entrance and scroll choreography |
+| Lenis | Smooth scrolling (respecting `prefers-reduced-motion`) |
+| React Three Fiber / Three.js | Lazy-loaded 3D visual utilities |
+| React Icons | Accessible SVG icons |
 
 ---
 
-## Installation
+## Featured Projects
+
+- **LEENKIT** — Location-first social discovery platform for real-life hangouts ([leenkit.netlify.app](https://leenkit.netlify.app))
+- **AfroLife** — Persistent Afrobeats music-industry simulation game ([afrolife.georgebraimoh.workers.dev](https://www.afrolife.georgebraimoh.workers.dev))
+- **Screenly** — Movie discovery app powered by the OMDb API ([screenly-opal.vercel.app](https://screenly-opal.vercel.app/))
+- **ChopSpots** — Responsive food vendor discovery landing page built from Figma ([github.com/georgebraimoh/chopspots](https://github.com/georgebraimoh/chopspots))
+
+---
+
+## Local Development
 
 ```bash
-git clone https://github.com/georgebraimoh/george-braimoh-portfolio.git
-cd george-braimoh-portfolio
+git clone https://github.com/georgebraimoh/georgebraimoh.git
+cd georgebraimoh
 npm install
-```
-
----
-
-## Development
-
-```bash
 npm run dev
 ```
 
-Opens at `http://localhost:5173` with hot module replacement.
-
----
-
-## Build
-
-```bash
-npm run build
-```
-
-Output goes to `dist/` — static files ready for deployment.
-
-Preview the production build locally:
-
-```bash
-npm run preview
-```
-
----
-
-## Deployment
-
-### Vercel (recommended)
-
-1. Push the repo to GitHub
-2. Import the project at [vercel.com](https://vercel.com)
-3. Framework preset: **Vite**
-4. Build command: `npm run build`
-5. Output directory: `dist`
-
-### Netlify
-
-1. Connect your GitHub repo
-2. Build command: `npm run build`
-3. Publish directory: `dist`
-
----
-
-## Lighthouse Goals
-
-| Category | Target |
-|----------|--------|
-| Performance | ≥ 95 |
-| Accessibility | ≥ 95 |
-| Best Practices | ≥ 95 |
-| SEO | ≥ 95 |
-
-Run Lighthouse in Chrome DevTools on the production build (`npm run preview`) for accurate scores.
-
----
-
-## Folder Structure
-
-```
-src/
-  assets/
-    images/
-    icons/
-  components/
-    ui/           # Container, Button, Badge, SectionHeading, SocialLinks
-    layout/       # Navbar, Footer
-    cards/        # ProjectCard, SkillCard, TimelineItem, ContactItem
-  sections/
-    Hero/
-    About/
-    Projects/
-    Skills/
-    Experience/
-    Education/
-    Contact/
-  data/
-    projects.js
-    skills.js
-    experience.js
-    education.js
-    socials.js
-  hooks/
-  styles/
-    globals.css
-  App.jsx
-  main.jsx
-public/
-  resume.pdf
-  favicon.svg
-  images/
-```
-
----
-
-## Customization Guide
-
-### Update personal info
-
-Edit `src/data/socials.js` for name, links, email, and navigation.
-
-### Update projects
-
-Edit `src/data/projects.js` — add screenshots to `public/images/` and update URLs.
-
-### Update skills & experience
-
-Edit `src/data/skills.js` and `src/data/experience.js`.
-
-### Replace resume
-
-Replace `public/resume.pdf` with your actual CV PDF.
-
-### Replace profile photo
-
-Update the placeholder in `src/sections/Hero/Hero.jsx` with an `<img>` tag pointing to your photo in `src/assets/images/`.
-
-### Update SEO
-
-Edit meta tags in `index.html` and set your canonical URL.
-
-### Colors & typography
-
-Customize design tokens in `tailwind.config.js`.
-
----
-
-## Scripts
+### Scripts
 
 | Command | Description |
-|---------|-------------|
-| `npm run dev` | Start development server |
-| `npm run build` | Create production build |
-| `npm run preview` | Preview production build |
-| `npm run lint` | Run ESLint |
+|---|---|
+| `npm run dev` | Start Vite development server |
+| `npm run build` | Build production bundle into `dist/` |
+| `npm run preview` | Preview production build locally |
+| `npm run lint` | Run ESLint across `src/` |
 
 ---
 
-## License
+## Structure
 
-MIT — free to use and modify for your own portfolio.
-
----
-
-Built by **George Braimoh** with React and Tailwind CSS.
+```text
+src/
+  assets/images/     # Portrait cutout and project visuals
+  components/
+    cards/           # ProjectCard, SkillCard, TimelineItem, ContactItem
+    layout/          # Navbar, Footer
+    ui/              # Container, SectionHeading, Button, Badge, SocialLinks
+    visual/          # LiquidLogo, SmoothScrollProvider, LazyHeroStage, LazyShaderGradient, LiquidGlassCard
+  data/              # projects, skills, experience, education, socials
+  hooks/             # useVisualCapabilities
+  lib/               # gsap helper
+  sections/          # Hero, Practice, Projects, About, Skills, Experience, Education, Contact
+  styles/            # globals.css
+public/
+  resume.pdf         # CV download
+  favicon.svg
+```
