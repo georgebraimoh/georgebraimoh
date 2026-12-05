@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="E-commerce storefront preview">
+  <rect width="800" height="450" fill="#FFFFFF"/>
+  <rect x="40" y="40" width="160" height="160" rx="12" fill="#F3F4F6" stroke="#E5E7EB"/>
+  <rect x="220" y="40" width="160" height="160" rx="12" fill="#F3F4F6" stroke="#E5E7EB"/>
+  <rect x="400" y="40" width="160" height="160" rx="12" fill="#F3F4F6" stroke="#E5E7EB"/>
+  <rect x="580" y="40" width="160" height="160" rx="12" fill="#F3F4F6" stroke="#E5E7EB"/>
+  <text x="400" y="280" text-anchor="middle" fill="#111827" font-family="Inter, sans-serif" font-size="24" font-weight="600">E-commerce Store</text>
+</svg>

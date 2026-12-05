@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Real estate platform preview">
+  <rect width="800" height="450" fill="#F9FAFB"/>
+  <rect x="60" y="60" width="320" height="200" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <rect x="420" y="60" width="320" height="200" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <rect x="80" y="280" width="200" height="12" rx="4" fill="#111827"/>
+  <rect x="80" y="300" width="140" height="12" rx="4" fill="#6B7280"/>
+  <text x="400" y="380" text-anchor="middle" fill="#2563EB" font-family="Inter, sans-serif" font-size="20" font-weight="600">Real Estate Listings</text>
+</svg>

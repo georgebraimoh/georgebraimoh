@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Task dashboard preview">
+  <rect width="800" height="450" fill="#F9FAFB"/>
+  <rect x="40" y="40" width="220" height="370" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <rect x="280" y="40" width="220" height="370" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <rect x="520" y="40" width="220" height="370" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <text x="400" y="24" text-anchor="middle" fill="#111827" font-family="Inter, sans-serif" font-size="18" font-weight="600">Task Dashboard</text>
+</svg>
