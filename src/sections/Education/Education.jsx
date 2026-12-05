@@ -44,7 +44,7 @@ const Education = () => {
     <section
       id="education"
       ref={sectionRef}
-      className="section-padding border-b border-paper-border bg-paper-light text-primary"
+      className="section-padding border-b border-paper-border bg-paper-light text-primary editorial-grid-light"
       aria-labelledby="education-heading"
     >
       <Container>
@@ -61,10 +61,11 @@ const Education = () => {
             {education.map((item) => (
               <article
                 key={item.id}
-                className="rounded-card-lg border-2 border-primary bg-paper p-8 shadow-brutal transition-transform duration-300 hover:-translate-y-0.5"
+                className="rounded-card-lg border border-primary/15 border-l-4 border-l-cobalt bg-paper p-6 transition-colors duration-300 hover:border-cobalt/50 sm:p-8"
               >
                 <div className="flex flex-wrap items-center justify-between gap-2 border-b border-primary/15 pb-4">
-                  <span className="font-mono text-xs uppercase tracking-widest text-cobalt">
+                  <span className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-cobalt">
+                    <span className="h-1.5 w-1.5 bg-vermilion" aria-hidden="true" />
                     {item.period}
                   </span>
                 </div>

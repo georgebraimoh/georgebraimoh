@@ -10,7 +10,7 @@ const SectionHeading = ({
   const isDark = tone === 'dark';
 
   return (
-    <div className={`mb-12 sm:mb-16 ${align === 'center' ? 'text-center' : ''} ${className}`}>
+    <div className={`mb-10 sm:mb-12 ${align === 'center' ? 'text-center' : ''} ${className}`}>
       {eyebrow && (
         <p
           className={`editorial-kicker mb-4 flex items-center gap-3 ${

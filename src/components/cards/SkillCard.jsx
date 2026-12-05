@@ -5,7 +5,8 @@ const SkillCard = ({ index, title, summary, skills }) => (
   >
     <div>
       <div className="flex items-center justify-between gap-3 border-b border-white/10 pb-4">
-        <span className="font-mono text-xs font-semibold uppercase tracking-widest text-cobalt-bright transition-colors group-hover:text-vermilion-soft">
+        <span className="inline-flex items-center gap-2 font-mono text-xs font-semibold uppercase tracking-widest text-cobalt-bright transition-colors group-hover:text-vermilion-soft">
+          <span className="h-1.5 w-1.5 bg-vermilion" aria-hidden="true" />
           {index}
         </span>
         <span className="font-mono text-[11px] uppercase tracking-wider text-ink-muted">
@@ -19,7 +20,7 @@ const SkillCard = ({ index, title, summary, skills }) => (
       <p className="mt-2 text-sm leading-relaxed text-ink-muted">{summary}</p>
     </div>
 
-    <ul className="mt-8 divide-y divide-white/10 border-t border-white/10" role="list">
+    <ul className="mt-6 divide-y divide-white/10 border-t border-white/10" role="list">
       {skills.map((skill, idx) => (
         <li
           key={skill}

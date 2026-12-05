@@ -5,7 +5,6 @@ import Container from '@/components/ui/Container';
 import SectionHeading from '@/components/ui/SectionHeading';
 import Button from '@/components/ui/Button';
 import ContactItem from '@/components/cards/ContactItem';
-import { LazyShaderGradient, LiquidGlassCard } from '@/components/visual';
 import { useVisualCapabilities } from '@/hooks/useVisualCapabilities';
 import { getGsap } from '@/lib/gsap';
 import { profile, socialLinks } from '@/data/socials';
@@ -84,20 +83,10 @@ const Contact = () => {
     <section
       id="contact"
       ref={sectionRef}
-      className="relative overflow-hidden section-padding bg-ink text-paper editorial-grid-dark"
+      className="section-padding border-b border-white/15 bg-ink text-paper editorial-grid-dark"
       aria-labelledby="contact-heading"
     >
-      <LazyShaderGradient
-        className="opacity-50"
-        gradientProps={{
-          uSpeed: 0.12,
-          color1: '#0D0E12',
-          color2: '#1D4ED8',
-          color3: '#FF4A2A',
-        }}
-      />
-
-      <Container className="relative z-10">
+      <Container>
         <SectionHeading
           eyebrow="07 / Contact"
           titleId="contact-heading"
@@ -108,8 +97,9 @@ const Contact = () => {
 
         <div className="grid gap-10 lg:grid-cols-12 lg:items-start">
           <div data-contact-reveal className="min-w-0 lg:col-span-5">
-            <LiquidGlassCard tone="dark" contentClassName="p-6 sm:p-8">
-              <p className="font-mono text-xs uppercase tracking-widest text-cobalt-bright">
+            <div className="rounded-card-lg border border-white/15 border-l-4 border-l-vermilion bg-ink-surface p-6 sm:p-8">
+              <p className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-cobalt-bright">
+                <span className="h-1.5 w-1.5 bg-vermilion" aria-hidden="true" />
                 {profile.availability}
               </p>
               <p className="mt-4 text-lg leading-relaxed text-paper/90">
@@ -138,7 +128,7 @@ const Contact = () => {
                   Download CV
                 </Button>
               </div>
-            </LiquidGlassCard>
+            </div>
           </div>
 
           <div data-contact-reveal className="grid gap-4 sm:grid-cols-2 lg:col-span-7">

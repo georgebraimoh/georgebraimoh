@@ -16,41 +16,21 @@ const Experience = () => {
       if (prefersReducedMotion || !sectionRef.current) return;
       const { gsap } = getGsap();
       const items = sectionRef.current.querySelectorAll('[data-timeline-item]');
-      const lines = sectionRef.current.querySelectorAll('[data-timeline-line]');
 
       if (items.length) {
         gsap.fromTo(
           items,
-          { x: -18, opacity: 0 },
+          { y: 16, opacity: 0 },
           {
-            x: 0,
+            y: 0,
             opacity: 1,
-            duration: 0.65,
-            stagger: 0.1,
+            duration: 0.55,
+            stagger: 0.08,
             ease: 'power2.out',
             clearProps: 'transform,opacity',
             scrollTrigger: {
               trigger: sectionRef.current,
-              start: 'top 78%',
-              once: true,
-            },
-          }
-        );
-      }
-
-      if (lines.length) {
-        gsap.fromTo(
-          lines,
-          { scaleY: 0 },
-          {
-            scaleY: 1,
-            duration: 0.85,
-            stagger: 0.1,
-            ease: 'power2.out',
-            clearProps: 'transform',
-            scrollTrigger: {
-              trigger: sectionRef.current,
-              start: 'top 78%',
+              start: 'top 80%',
               once: true,
             },
           }
@@ -64,12 +44,12 @@ const Experience = () => {
     <section
       id="experience"
       ref={sectionRef}
-      className="section-padding border-b border-paper-border bg-paper text-primary"
+      className="border-b border-paper-border bg-paper px-4 py-14 text-primary editorial-grid-light sm:px-6 sm:py-16 lg:px-10 lg:py-20"
       aria-labelledby="experience-heading"
     >
       <Container>
-        <div className="grid gap-12 lg:grid-cols-12">
-          <div className="lg:col-span-5 lg:sticky lg:top-28 lg:self-start">
+        <div className="grid gap-10 lg:grid-cols-12 lg:gap-12">
+          <div className="lg:col-span-4 lg:sticky lg:top-28 lg:self-start">
             <SectionHeading
               eyebrow="05 / Experience"
               titleId="experience-heading"
@@ -80,14 +60,16 @@ const Experience = () => {
             />
           </div>
 
-          <div className="lg:col-span-7">
-            {experience.map((item, index) => (
-              <TimelineItem
-                key={item.id}
-                {...item}
-                isLast={index === experience.length - 1}
-              />
-            ))}
+          <div className="lg:col-span-8">
+            <div className="divide-y divide-primary/15 border-y border-primary/15">
+              {experience.map((item, index) => (
+                <TimelineItem
+                  key={item.id}
+                  {...item}
+                  index={`0${index + 1}`}
+                />
+              ))}
+            </div>
           </div>
         </div>
       </Container>

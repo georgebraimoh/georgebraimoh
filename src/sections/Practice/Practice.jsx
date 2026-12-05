@@ -59,7 +59,8 @@ const Practice = () => {
             />
 
             <div className="border-l-2 border-vermilion pl-5">
-              <p className="font-mono text-xs uppercase tracking-widest text-secondary">
+              <p className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-secondary">
+                <span className="h-1.5 w-1.5 bg-cobalt" aria-hidden="true" />
                 Core Philosophy
               </p>
               <p className="mt-2 text-base font-medium leading-relaxed text-primary">
@@ -97,7 +98,7 @@ const Practice = () => {
                         {item.focus.map((tag) => (
                           <span
                             key={tag}
-                            className="border border-primary/15 bg-white/70 px-2.5 py-1 font-mono text-[11px] uppercase tracking-wider text-primary/80"
+                            className="rounded-sm border border-primary/15 bg-white px-2.5 py-1 font-mono text-[11px] uppercase tracking-wider text-primary/80"
                           >
                             {tag}
                           </span>

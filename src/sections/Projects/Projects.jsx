@@ -63,7 +63,7 @@ const Projects = () => {
     <section
       id="projects"
       ref={sectionRef}
-      className="section-padding border-b border-white/15 bg-ink text-paper"
+      className="section-padding border-b border-white/15 bg-ink text-paper editorial-grid-dark"
       aria-labelledby="projects-heading"
     >
       <Container>
@@ -75,12 +75,12 @@ const Projects = () => {
             subtitle="Real products, interactive music-industry worldbuilding, and design-to-code implementations."
             tone="dark"
           />
-          <p className="mb-12 font-mono text-xs uppercase tracking-widest text-ink-muted sm:mb-16">
+          <p className="mb-10 font-mono text-xs uppercase tracking-widest text-ink-muted sm:mb-12">
             {featuredProjects.length} Selected Works
           </p>
         </div>
 
-        <div className="space-y-12 lg:space-y-16">
+        <div className="space-y-8 lg:space-y-10">
           {featuredProjects.map((project) => (
             <ProjectCard key={project.id} project={project} />
           ))}

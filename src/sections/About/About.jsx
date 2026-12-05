@@ -2,7 +2,6 @@ import { useRef } from 'react';
 import { useGSAP } from '@gsap/react';
 import Container from '@/components/ui/Container';
 import SectionHeading from '@/components/ui/SectionHeading';
-import { LiquidGlassCard } from '@/components/visual';
 import { useVisualCapabilities } from '@/hooks/useVisualCapabilities';
 import { getGsap } from '@/lib/gsap';
 import { profile } from '@/data/socials';
@@ -61,7 +60,7 @@ const About = () => {
     <section
       id="about"
       ref={sectionRef}
-      className="section-padding border-b border-paper-border bg-paper text-primary"
+      className="section-padding border-b border-paper-border bg-paper text-primary editorial-grid-light"
       aria-labelledby="about-heading"
     >
       <Container>
@@ -79,21 +78,22 @@ const About = () => {
               {profile.aboutLead}
             </p>
 
-            <LiquidGlassCard tone="light" contentClassName="p-5">
-              <p className="font-mono text-[11px] uppercase tracking-widest text-cobalt">
+            <div className="rounded-card-lg border border-primary/15 border-l-4 border-l-cobalt bg-paper-light p-6">
+              <p className="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-widest text-cobalt">
+                <span className="h-1.5 w-1.5 bg-vermilion" aria-hidden="true" />
                 Beyond the Code
               </p>
               <div className="mt-3 flex flex-wrap gap-2">
                 {profile.interests.map((interest) => (
                   <span
                     key={interest}
-                    className="border border-primary/15 bg-white/80 px-2.5 py-1 font-mono text-[11px] uppercase tracking-wider text-primary"
+                    className="rounded-sm border border-primary/15 bg-white px-2.5 py-1 font-mono text-[11px] uppercase tracking-wider text-primary"
                   >
                     {interest}
                   </span>
                 ))}
               </div>
-            </LiquidGlassCard>
+            </div>
           </div>
 
           {/* Right Personal Narrative + Principles */}
@@ -104,12 +104,12 @@ const About = () => {
               ))}
             </div>
 
-            <div className="mt-10 grid gap-5 border-t border-primary/15 pt-8 sm:grid-cols-3">
+            <div className="mt-8 grid gap-4 border-t border-primary/15 pt-8 sm:grid-cols-3">
               {principles.map((item) => (
                 <div
                   key={item.code}
                   data-about-reveal
-                  className="group space-y-2 rounded-card border border-transparent p-3 -m-3 transition-colors hover:border-primary/15 hover:bg-paper-light"
+                  className="group space-y-2 rounded-card border border-primary/15 bg-paper-light p-5 transition-colors hover:border-cobalt/50"
                 >
                   <span className="inline-flex h-7 w-7 items-center justify-center rounded-sm bg-ink font-mono text-xs font-bold text-paper transition-colors group-hover:bg-cobalt">
                     {item.code}
