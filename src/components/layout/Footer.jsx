@@ -8,7 +8,7 @@ const Footer = () => {
   return (
     <footer className="bg-ink text-ink-muted editorial-grid-dark">
       <Container className="py-10">
-        <div className="flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-center">
+        <div className="flex flex-col items-start justify-between gap-4 md:flex-row md:items-center">
           <div className="flex items-center gap-3">
             <LiquidLogo size={28} label="GB" variant="dark" />
             <p className="font-mono text-xs uppercase tracking-wider text-paper/80">

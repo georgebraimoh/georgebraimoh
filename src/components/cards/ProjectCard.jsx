@@ -68,7 +68,7 @@ const ProjectCard = ({ project }) => {
             </div>
           </div>
 
-          <div className="flex min-w-0 flex-col justify-between p-6 sm:p-8 lg:col-span-6">
+          <div className="flex min-w-0 flex-col justify-between p-5 sm:p-8 lg:col-span-6">
             <div>
               <div className="flex items-center justify-between gap-3 border-b border-primary/15 pb-4 font-mono text-xs uppercase tracking-widest text-secondary">
                 <span className="inline-flex items-center gap-2 text-cobalt">
@@ -139,8 +139,8 @@ const ProjectCard = ({ project }) => {
           </div>
         </div>
 
-        <div className="grid gap-8 p-6 sm:p-8 lg:grid-cols-12 lg:items-end">
-          <div className="lg:col-span-7">
+        <div className="grid gap-8 p-5 sm:p-8 lg:grid-cols-12 lg:items-start">
+          <div className="min-w-0 lg:col-span-7">
             <h3 className="font-display text-2xl font-extrabold uppercase tracking-tight text-paper sm:text-4xl">
               {project.title}
             </h3>
@@ -152,8 +152,8 @@ const ProjectCard = ({ project }) => {
             </p>
           </div>
 
-          <div className="flex flex-col justify-between gap-6 lg:col-span-5 lg:items-end">
-            <div className="flex flex-wrap gap-1.5 lg:justify-end">
+          <div className="flex min-w-0 flex-col justify-between gap-6 border-t border-white/10 pt-6 lg:col-span-5 lg:border-l lg:border-t-0 lg:pl-8 lg:pt-0">
+            <div className="flex flex-wrap gap-1.5">
               {project.stack.map((tech) => (
                 <Badge key={tech} variant="dark">
                   {tech}
@@ -171,7 +171,7 @@ const ProjectCard = ({ project }) => {
     return (
       <article
         data-project-block
-        className="group overflow-hidden rounded-card-lg border border-white/15 bg-ink-surface p-6 text-paper transition-colors duration-300 hover:border-cobalt-bright/50 sm:p-8"
+        className="group overflow-hidden rounded-card-lg border border-white/15 bg-ink-surface p-5 text-paper transition-colors duration-300 hover:border-cobalt-bright/50 sm:p-8"
       >
         <div className="grid items-center gap-8 lg:grid-cols-12 lg:gap-10">
           <div className="flex min-w-0 flex-col justify-between lg:col-span-5">
@@ -231,7 +231,7 @@ const ProjectCard = ({ project }) => {
       className="group overflow-hidden rounded-card-lg border border-paper/80 border-l-4 border-l-vermilion bg-paper text-primary transition-colors duration-300"
     >
       <div className="grid items-stretch lg:grid-cols-12">
-        <div className="min-w-0 border-b border-primary/15 bg-paper-light p-5 sm:p-6 lg:col-span-5 lg:border-b-0 lg:border-r">
+        <div className="min-w-0 border-b border-primary/15 bg-paper-light p-5 sm:p-8 lg:col-span-5 lg:border-b-0 lg:border-r">
           <div className="overflow-hidden rounded-card border border-primary/15 bg-white">
             <img
               data-project-media
@@ -243,7 +243,7 @@ const ProjectCard = ({ project }) => {
           </div>
         </div>
 
-        <div className="flex min-w-0 flex-col justify-between p-6 sm:p-8 lg:col-span-7">
+        <div className="flex min-w-0 flex-col justify-between p-5 sm:p-8 lg:col-span-7">
           <div>
             <div className="flex items-center justify-between gap-3 border-b border-primary/15 pb-4 font-mono text-xs uppercase tracking-widest text-secondary">
               <span className="inline-flex items-center gap-2 text-vermilion">

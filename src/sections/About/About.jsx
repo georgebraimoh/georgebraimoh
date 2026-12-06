@@ -104,17 +104,17 @@ const About = () => {
               ))}
             </div>
 
-            <div className="mt-8 grid gap-4 border-t border-primary/15 pt-8 sm:grid-cols-3">
+            <div className="mt-8 grid gap-4 border-t border-primary/15 pt-8 sm:grid-cols-2 xl:grid-cols-3">
               {principles.map((item) => (
                 <div
                   key={item.code}
                   data-about-reveal
-                  className="group space-y-2 rounded-card border border-primary/15 bg-paper-light p-5 transition-colors hover:border-cobalt/50"
+                  className="group min-w-0 space-y-2 rounded-card border border-primary/15 bg-paper-light p-4 transition-colors hover:border-cobalt/50 sm:p-5"
                 >
                   <span className="inline-flex h-7 w-7 items-center justify-center rounded-sm bg-ink font-mono text-xs font-bold text-paper transition-colors group-hover:bg-cobalt">
                     {item.code}
                   </span>
-                  <h3 className="font-display text-lg font-bold uppercase tracking-tight text-primary">
+                  <h3 className="font-display text-base font-bold uppercase tracking-tight text-primary sm:text-lg">
                     {item.title}
                   </h3>
                   <p className="text-sm leading-relaxed text-secondary">{item.text}</p>

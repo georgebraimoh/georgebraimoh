@@ -8,9 +8,10 @@ const SectionHeading = ({
   className = '',
 }) => {
   const isDark = tone === 'dark';
+  const defaultSpacing = /\bmb-/.test(className) ? '' : 'mb-10 sm:mb-12';
 
   return (
-    <div className={`mb-10 sm:mb-12 ${align === 'center' ? 'text-center' : ''} ${className}`}>
+    <div className={`${defaultSpacing} ${align === 'center' ? 'text-center' : ''} ${className}`}>
       {eyebrow && (
         <p
           className={`editorial-kicker mb-4 flex items-center gap-3 ${

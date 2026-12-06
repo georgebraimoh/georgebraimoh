@@ -73,7 +73,7 @@ const Hero = () => {
   return (
     <section
       ref={heroRef}
-      className="relative flex min-h-[calc(100svh-4.75rem)] items-end overflow-hidden border-b border-white/15 bg-ink text-paper editorial-grid-dark"
+      className="relative flex items-end overflow-hidden border-b border-white/15 bg-ink text-paper editorial-grid-dark md:min-h-[calc(100svh-4.75rem)]"
       aria-labelledby="hero-heading"
     >
       {/* Subtle Horizontal Horizon Line Tying Left Typography to Right Stage */}
@@ -84,9 +84,9 @@ const Hero = () => {
       />
 
       <Container className="relative z-10 pt-8 sm:pt-10 lg:pt-12">
-        <div className="grid items-end gap-8 md:grid-cols-12 md:gap-8 lg:gap-10">
+        <div className="grid items-end gap-8 md:grid-cols-12 md:gap-8 lg:gap-12">
           {/* Left Typographic & Editorial Action Zone */}
-          <div className="min-w-0 pb-6 md:col-span-7 md:self-center md:pb-14 lg:col-span-6 xl:col-span-7 xl:pb-16">
+          <div className="min-w-0 pb-2 md:col-span-7 md:self-center md:pb-12 xl:pb-16">
             <h1
               id="hero-heading"
               className="font-display text-hero uppercase text-paper break-words"
@@ -96,77 +96,75 @@ const Hero = () => {
                   George
                 </span>
               </span>
-              <span className="block overflow-hidden md:pl-6 lg:pl-14">
+              <span className="block overflow-hidden">
                 <span data-hero-line className="inline-flex items-baseline gap-2.5 text-cobalt-bright">
                   Braimoh
-                  <span className="inline-block h-3 w-3 bg-vermilion sm:h-4 sm:w-4" aria-hidden="true" />
+                  <span className="inline-block h-3 w-3 shrink-0 bg-vermilion sm:h-4 sm:w-4" aria-hidden="true" />
                 </span>
               </span>
             </h1>
 
-            <div data-hero-rule className="my-6 h-px w-full origin-left bg-white/15 sm:my-8" />
+            <div data-hero-rule className="my-5 h-px w-full origin-left bg-white/15 sm:my-7" />
 
-            <div className="grid gap-7 lg:grid-cols-12 lg:items-start">
-              <div data-hero-reveal className="lg:col-span-7">
-                <p className="text-base leading-[1.7] text-paper/85 sm:text-lg">
-                  {profile.heroStatement}
-                </p>
+            <div data-hero-reveal className="max-w-xl">
+              <p className="text-base leading-[1.7] text-paper/85 sm:text-lg">
+                {profile.heroStatement}
+              </p>
 
-                <div className="mt-7 flex flex-wrap items-center gap-3.5">
-                  <Button href="#projects" variant="accent" size="lg">
-                    Explore Work
-                    <HiArrowDownRight
-                      className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:translate-y-0.5"
-                      aria-hidden="true"
-                    />
-                  </Button>
+              <div className="mt-6 flex flex-wrap items-center gap-3.5 sm:mt-7">
+                <Button href="#projects" variant="accent" size="lg">
+                  Explore Work
+                  <HiArrowDownRight
+                    className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:translate-y-0.5"
+                    aria-hidden="true"
+                  />
+                </Button>
 
-                  <Button
-                    href={socialLinks.resume}
-                    target="_blank"
-                    download
-                    variant="outline-dark"
-                    size="lg"
-                    ariaLabel="Download CV as PDF"
-                  >
-                    Download CV
-                    <HiArrowUpRight
-                      className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-                      aria-hidden="true"
-                    />
-                  </Button>
-                </div>
+                <Button
+                  href={socialLinks.resume}
+                  target="_blank"
+                  download
+                  variant="outline-dark"
+                  size="lg"
+                  ariaLabel="Download CV as PDF"
+                >
+                  Download CV
+                  <HiArrowUpRight
+                    className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                    aria-hidden="true"
+                  />
+                </Button>
+              </div>
+            </div>
+
+            <div
+              data-hero-reveal
+              className="mt-7 flex flex-wrap items-center justify-between gap-4 border-t border-white/10 pt-5 sm:mt-8"
+            >
+              <div className="flex flex-wrap items-center gap-5">
+                <a
+                  href="#about"
+                  className="btn-press inline-flex items-center gap-2 rounded-md py-1 font-mono text-xs uppercase tracking-widest text-paper/80 transition-colors hover:text-vermilion focus-ring"
+                >
+                  <span className="h-1.5 w-1.5 bg-vermilion" aria-hidden="true" />
+                  About
+                </a>
+                <a
+                  href="#contact"
+                  className="btn-press inline-flex items-center gap-2 rounded-md py-1 font-mono text-xs uppercase tracking-widest text-paper/80 transition-colors hover:text-cobalt-bright focus-ring"
+                >
+                  <span className="h-1.5 w-1.5 bg-cobalt-bright" aria-hidden="true" />
+                  Contact
+                </a>
               </div>
 
-              <div
-                data-hero-reveal
-                className="flex flex-wrap items-center justify-between gap-5 border-t border-white/10 pt-5 lg:col-span-5 lg:flex-col lg:items-start lg:border-l lg:border-t-0 lg:pl-6 lg:pt-0"
-              >
-                <div className="flex items-center gap-5 lg:flex-col lg:items-start lg:gap-2.5">
-                  <a
-                    href="#about"
-                    className="btn-press inline-flex items-center gap-2 rounded-md px-1 py-1 font-mono text-xs uppercase tracking-widest text-paper/80 transition-colors hover:text-vermilion focus-ring"
-                  >
-                    <span className="h-1.5 w-1.5 bg-vermilion" aria-hidden="true" />
-                    About
-                  </a>
-                  <a
-                    href="#contact"
-                    className="btn-press inline-flex items-center gap-2 rounded-md px-1 py-1 font-mono text-xs uppercase tracking-widest text-paper/80 transition-colors hover:text-cobalt-bright focus-ring"
-                  >
-                    <span className="h-1.5 w-1.5 bg-cobalt-bright" aria-hidden="true" />
-                    Contact
-                  </a>
-                </div>
-
-                <SocialLinks links={heroSocialLinks} size="sm" tone="dark" />
-              </div>
+              <SocialLinks links={heroSocialLinks} size="sm" tone="dark" />
             </div>
           </div>
 
           {/* Right Grounded Editorial Portrait Stage (Static Cutout Breaking Above Framed Panel) */}
-          <div className="min-w-0 self-end md:col-span-5 lg:col-span-6 xl:col-span-5">
-            <div className="relative ml-auto aspect-[942/938] w-full max-w-[360px] select-none sm:max-w-[420px] md:max-w-none lg:max-w-[500px] xl:max-w-[540px]">
+          <div className="min-w-0 self-end md:col-span-5">
+            <div className="relative mx-auto aspect-[942/938] w-full max-w-[320px] select-none sm:max-w-[380px] md:ml-auto md:mr-0 md:max-w-none lg:max-w-[490px] xl:max-w-[530px]">
               {/* Back Architectural Hairline Frame Behind Upper Portrait */}
               <div
                 data-hero-backdrop

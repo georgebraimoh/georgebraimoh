@@ -67,15 +67,16 @@ const Projects = () => {
       aria-labelledby="projects-heading"
     >
       <Container>
-        <div className="flex flex-wrap items-end justify-between gap-6">
+        <div className="mb-10 flex flex-col gap-4 sm:mb-12 sm:flex-row sm:items-end sm:justify-between">
           <SectionHeading
             eyebrow="02 / Selected Work"
             titleId="projects-heading"
             title="Projects & Worlds"
             subtitle="Real products, interactive music-industry worldbuilding, and design-to-code implementations."
             tone="dark"
+            className="mb-0"
           />
-          <p className="mb-10 font-mono text-xs uppercase tracking-widest text-ink-muted sm:mb-12">
+          <p className="shrink-0 font-mono text-xs uppercase tracking-widest text-ink-muted">
             {featuredProjects.length} Selected Works
           </p>
         </div>

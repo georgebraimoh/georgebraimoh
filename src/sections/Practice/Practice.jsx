@@ -76,10 +76,10 @@ const Practice = () => {
                 <article
                   key={item.index}
                   data-practice-row
-                  className="group py-7 transition-colors duration-200 hover:bg-paper-light/80 sm:px-4"
+                  className="group py-6 transition-colors duration-200 hover:bg-paper-light/70 sm:py-7"
                 >
-                  <div className="grid gap-4 sm:grid-cols-[56px_1fr]">
-                    <span className="font-mono text-sm font-semibold text-cobalt transition-colors group-hover:text-vermilion">
+                  <div className="grid gap-3 sm:grid-cols-[48px_1fr] sm:gap-4">
+                    <span className="font-mono text-sm font-semibold text-cobalt transition-colors group-hover:text-vermilion sm:pt-1">
                       {item.index}
                     </span>
 

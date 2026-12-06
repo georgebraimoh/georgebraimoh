@@ -82,7 +82,7 @@ const Navbar = () => {
         <Container>
           <div className="py-2.5 sm:py-3">
             <nav
-              className={`relative flex items-center justify-between gap-4 rounded-xl border px-3.5 py-2 transition-all duration-300 sm:px-4 ${
+              className={`relative flex items-center justify-between gap-3 rounded-xl border px-3 py-2 transition-all duration-300 sm:gap-4 sm:px-4 ${
                 isScrolled
                   ? 'border-white/20 bg-ink-surface/95 shadow-[0_14px_34px_rgba(0,0,0,0.4)]'
                   : 'border-white/10 bg-ink-surface/65'
@@ -92,18 +92,18 @@ const Navbar = () => {
               {/* Brand Mark */}
               <a
                 href="#"
-                className="group inline-flex items-center gap-2.5 rounded-lg px-1 py-0.5 text-paper focus-ring"
+                className="group inline-flex shrink-0 items-center gap-2 rounded-lg px-1 py-0.5 text-paper focus-ring sm:gap-2.5"
                 aria-label="George Braimoh home"
               >
                 <LiquidLogo size={32} label="GB" variant="dark" />
-                <span className="font-display text-sm font-bold uppercase tracking-wider text-paper transition-colors group-hover:text-cobalt-bright">
+                <span className="whitespace-nowrap font-display text-xs font-bold uppercase tracking-wider text-paper transition-colors group-hover:text-cobalt-bright sm:text-sm">
                   George Braimoh
                 </span>
               </a>
 
               {/* Desktop Navigation Links with Active Tracking */}
               <ul
-                className="hidden items-center gap-1 rounded-lg border border-white/10 bg-ink/70 p-1 lg:flex"
+                className="hidden items-center gap-0.5 rounded-lg border border-white/10 bg-ink/70 p-1 lg:flex xl:gap-1"
                 role="list"
               >
                 {navLinks.map(({ label, href }) => {
@@ -113,7 +113,7 @@ const Navbar = () => {
                       <a
                         href={href}
                         aria-current={isActive ? 'location' : undefined}
-                        className={`relative inline-flex items-center gap-1.5 rounded-md px-3.5 py-1.5 font-mono text-[11px] uppercase tracking-widest transition-all duration-200 focus-ring ${
+                        className={`relative inline-flex items-center gap-1.5 whitespace-nowrap rounded-md px-2.5 py-1.5 font-mono text-[11px] uppercase tracking-widest transition-all duration-200 focus-ring xl:px-3.5 ${
                           isActive
                             ? 'bg-cobalt text-white shadow-soft'
                             : 'text-ink-muted hover:bg-white/5 hover:text-paper'
@@ -127,7 +127,7 @@ const Navbar = () => {
               </ul>
 
               {/* Right Utility & CV Action */}
-              <div className="hidden items-center gap-2 lg:flex">
+              <div className="hidden shrink-0 items-center gap-2 lg:flex">
                 <a
                   href={socialLinks.github}
                   target="_blank"
@@ -160,7 +160,7 @@ const Navbar = () => {
               </div>
 
               {/* Mobile Controls */}
-              <div className="flex items-center gap-2 lg:hidden">
+              <div className="flex shrink-0 items-center gap-2 lg:hidden">
                 <Button
                   href={socialLinks.resume}
                   target="_blank"

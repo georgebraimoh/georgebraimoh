@@ -31,7 +31,7 @@ const ContactItem = ({ type, label, value, href }) => {
         href={href}
         target={isDirectAction ? undefined : '_blank'}
         rel={isDirectAction ? undefined : 'noopener noreferrer'}
-        className="btn-press flex items-center gap-4 rounded-card-lg border border-white/15 bg-ink-surface p-4 hover:-translate-y-0.5 hover:border-cobalt-bright/60 focus-ring"
+        className="btn-press flex min-w-0 items-center gap-4 rounded-card-lg border border-white/15 bg-ink-surface p-4 hover:-translate-y-0.5 hover:border-cobalt-bright/60 focus-ring"
       >
         {content}
       </a>
@@ -39,7 +39,7 @@ const ContactItem = ({ type, label, value, href }) => {
   }
 
   return (
-    <div className="flex items-center gap-4 rounded-card-lg border border-white/15 bg-ink-surface p-4">
+    <div className="flex min-w-0 items-center gap-4 rounded-card-lg border border-white/15 bg-ink-surface p-4">
       {content}
     </div>
   );

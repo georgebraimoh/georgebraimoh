@@ -48,8 +48,8 @@ export default {
         'card-xl': '20px',
       },
       fontSize: {
-        hero: ['clamp(2.1rem,5.2vw,5.25rem)', { lineHeight: '0.94', fontWeight: '800', letterSpacing: '-0.035em' }],
-        'section-title': ['clamp(1.75rem,3.8vw,3.25rem)', { lineHeight: '1.04', fontWeight: '800', letterSpacing: '-0.03em' }],
+        hero: ['clamp(2.2rem,4.8vw,4.75rem)', { lineHeight: '0.94', fontWeight: '800', letterSpacing: '-0.035em' }],
+        'section-title': ['clamp(1.75rem,3.6vw,3.1rem)', { lineHeight: '1.05', fontWeight: '800', letterSpacing: '-0.03em' }],
         'card-title': ['1.25rem', { lineHeight: '1.2', fontWeight: '700' }],
       },
       boxShadow: {

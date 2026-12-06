@@ -95,16 +95,18 @@ const Contact = () => {
           tone="dark"
         />
 
-        <div className="grid gap-10 lg:grid-cols-12 lg:items-start">
+        <div className="grid gap-8 lg:grid-cols-12 lg:items-stretch">
           <div data-contact-reveal className="min-w-0 lg:col-span-5">
-            <div className="rounded-card-lg border border-white/15 border-l-4 border-l-vermilion bg-ink-surface p-6 sm:p-8">
-              <p className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-cobalt-bright">
-                <span className="h-1.5 w-1.5 bg-vermilion" aria-hidden="true" />
-                {profile.availability}
-              </p>
-              <p className="mt-4 text-lg leading-relaxed text-paper/90">
-                Whether you are hiring an engineer who cares deeply about UI craft, shipping a digital product, or building an interactive media experience, reach out directly.
-              </p>
+            <div className="flex h-full flex-col justify-between rounded-card-lg border border-white/15 border-l-4 border-l-vermilion bg-ink-surface p-5 sm:p-8">
+              <div>
+                <p className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-cobalt-bright">
+                  <span className="h-1.5 w-1.5 bg-vermilion" aria-hidden="true" />
+                  {profile.availability}
+                </p>
+                <p className="mt-4 text-base leading-relaxed text-paper/90 sm:text-lg">
+                  Whether you are hiring an engineer who cares deeply about UI craft, shipping a digital product, or building an interactive media experience, reach out directly.
+                </p>
+              </div>
 
               <div className="mt-8 flex flex-wrap gap-3">
                 <Button
@@ -131,7 +133,7 @@ const Contact = () => {
             </div>
           </div>
 
-          <div data-contact-reveal className="grid gap-4 sm:grid-cols-2 lg:col-span-7">
+          <div data-contact-reveal className="grid min-w-0 gap-4 sm:grid-cols-2 lg:col-span-7">
             {contactItems.map((item) => (
               <ContactItem key={item.label} {...item} />
             ))}
